@@ -51,6 +51,7 @@ Learning, practicing, and improving step by step every day.
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/KavyaJain19/Daily-DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/KavyaJain19/Daily-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/KavyaJain19/Daily-DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
+| [2295-replace-elements-in-an-array](https://github.com/KavyaJain19/Daily-DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/KavyaJain19/Daily-DSA/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/KavyaJain19/Daily-DSA/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3483-unique-3-digit-even-numbers](https://github.com/KavyaJain19/Daily-DSA/tree/master/3483-unique-3-digit-even-numbers) |
@@ -130,6 +131,7 @@ Learning, practicing, and improving step by step every day.
 | ------- |
 | [0202-happy-number](https://github.com/KavyaJain19/Daily-DSA/tree/master/0202-happy-number) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/KavyaJain19/Daily-DSA/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2295-replace-elements-in-an-array](https://github.com/KavyaJain19/Daily-DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/KavyaJain19/Daily-DSA/tree/master/3483-unique-3-digit-even-numbers) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/KavyaJain19/Daily-DSA/tree/master/3532-path-existence-queries-in-a-graph-i) |
 ## Binary Search
@@ -193,6 +195,7 @@ Learning, practicing, and improving step by step every day.
 | [1260-shift-2d-grid](https://github.com/KavyaJain19/Daily-DSA/tree/master/1260-shift-2d-grid) |
 | [1603-design-parking-system](https://github.com/KavyaJain19/Daily-DSA/tree/master/1603-design-parking-system) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/KavyaJain19/Daily-DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2295-replace-elements-in-an-array](https://github.com/KavyaJain19/Daily-DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/KavyaJain19/Daily-DSA/tree/master/3498-reverse-degree-of-a-string) |
 ## Design
 |  |
